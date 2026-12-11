@@ -258,8 +258,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const addToCalendarBtn = document.getElementById('addToCalendarBtn');
   if (addToCalendarBtn) {
     addToCalendarBtn.addEventListener('click', () => {
-      const eventTitle = "Wedding Invitation — Naseem & Fidha Nasnin | Sayis & Salma";
-      const eventDetails = "Wedding Invitation for Naseem & Fidha Nasnin and Sayis & Salma. Nikkah at 11:30 AM, Function 12:00 PM – 4:00 PM on Wednesday, 30th December 2026 at VVK Convention Centre, Panthavoor.";
+      const eventTitle = "Wedding Invitation — Naseem & Fidha Nasnin | Salma & Sayis";
+      const eventDetails = "Wedding Invitation for Naseem & Fidha Nasnin and Salma & Sayis. Nikkah at 11:30 AM, Function 12:00 PM – 4:00 PM on Wednesday, 30th December 2026 at VVK Convention Centre, Panthavoor.";
       const eventLocation = "VVK Convention Centre, Panthavoor";
       const startDate = "20261230T060000Z";
       const endDate = "20261230T103000Z";
