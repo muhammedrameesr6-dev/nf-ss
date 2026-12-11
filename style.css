@@ -140,7 +140,7 @@ body {
   position: fixed;
   inset: 0;
   z-index: 999;
-  background-color: #000000;
+  background-color: var(--bg-offwhite);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -148,11 +148,21 @@ body {
   transition: opacity 0.8s ease;
 }
 
+.video-intro-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(232, 213, 210, 0.25);
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
+
 .intro-video {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
+  filter: sepia(0.45) hue-rotate(-28deg) saturate(1.12) brightness(1.01);
 }
 
 /* Main App Wrapper */
